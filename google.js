@@ -1,0 +1,1 @@
+(typeof module === 'object' ? module : (window.LTN_GOOGLE = {}, { set exports(v) { window.LTN_GOOGLE = v; } })).exports = {"web":{"id":"768442787347-49uqraslg1du3i93i3gi6p9uirbop9c2.apps.googleusercontent.com"}};
