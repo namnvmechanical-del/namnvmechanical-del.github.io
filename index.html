@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi" data-v="1.6.0"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://*.googleapis.com; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="Tiếng Nhật"><meta name="theme-color" media="(prefers-color-scheme:light)" content="#ffffff"><meta name="theme-color" media="(prefers-color-scheme:dark)" content="#0e0f14"><title>Luyện tiếng Nhật</title>
+<html lang="vi" data-v="1.7.0"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://*.googleapis.com; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="Tiếng Nhật"><meta name="theme-color" media="(prefers-color-scheme:light)" content="#ffffff"><meta name="theme-color" media="(prefers-color-scheme:dark)" content="#0e0f14"><title>Luyện tiếng Nhật</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
 </head><body>
@@ -10,6 +10,8 @@
 <button data-go="t" class="pc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 15.5 16 5.5l3 3-10 10H6z"/></svg>Luyện dịch</button>
 <button data-go="h" class="pc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v9H9l-4 3.5V14H4zM18.5 9H20v8h-1v3l-3.5-3H11"/></svg>Hội thoại</button>
 <button data-go="d" class="pc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5zM8.500 10h7M8.500 13.500h7M8.500 17h4"/></svg>Luyện đọc</button>
+<button data-go="l" class="pc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 9.700h16M4 14.300h16M4 19h9"/></svg>Đọc dài</button>
+<button data-go="k" class="pc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8.500h8M12 8.500V16M8.500 16h7M9 12.200h6"/></svg>Kanji</button>
 <button data-go="dict" class="pc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4.500 4.500"/></svg>Tra từ</button>
 <button data-go="stats" class=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7m7 7V5m7 15v-10"/></svg>Thống kê</button>
 <button data-go="set" class=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>Cài đặt</button>
@@ -23,6 +25,8 @@
  <div class="deck kt"><button class="dk" data-go="t"><span class="rain" lang="ja" aria-hidden="true">毎朝 会社 工場 部品 電車 約束 天気 昼休み 図面 残業</span><span class="kj" lang="ja" aria-hidden="true">翻訳</span><b>Luyện dịch</b><span>Việt sang Nhật</span><small>Gõ câu tiếng Nhật, app chữa từng câu</small></button><div class="pills" data-nx="t"></div></div>
  <div class="deck kh"><button class="dk" data-go="h"><span class="rain" lang="ja" aria-hidden="true">お疲れ様です はい、分かりました 大丈夫ですか お願いします すみません 了解です</span><span class="kj" lang="ja" aria-hidden="true">会話</span><b>Hội thoại</b><span>Đời sống và xưởng cơ khí</span><small>Nghe, nói theo và trả lời</small></button><div class="pills" data-nx="h"></div></div>
  <div class="deck kd"><button class="dk" data-go="d"><span class="rain" lang="ja" aria-hidden="true">日記 手紙 新聞 物語 科学 歴史 お知らせ 意見 機械 季節</span><span class="kj" lang="ja" aria-hidden="true">読解</span><b>Luyện đọc</b><span>Nhật sang Việt</span><small>Đọc đoạn văn rồi gõ bản dịch</small></button><div class="pills" data-nx="d"></div></div>
+ <div class="deck kk"><button class="dk" data-go="k"><span class="rain" lang="ja" aria-hidden="true">日 月 火 水 木 金 土 山 川 働 安 全 機 械 図 面</span><span class="kj" lang="ja" aria-hidden="true">漢字</span><b>Kanji</b><span>2136 chữ, N5 đến N1</span><small>Âm Hán Việt, thứ tự nét, từ và quiz</small></button><div class="pills" data-nx="k"></div></div>
+ <div class="deck kl"><button class="dk" data-go="l"><span class="rain" lang="ja" aria-hidden="true">物語 昔話 日記 便り 旅 思い出 手紙 事件 発見 笑い話</span><span class="kj" lang="ja" aria-hidden="true">長文</span><b>Đọc dài</b><span>Truyện, nhật ký, tin tức, thư</span><small>Bài dài hơn, chia theo thể loại</small></button><div class="pills" data-nx="l"></div></div>
  <div class="deck kw"><button class="dk" data-go="dict"><span class="rain" lang="ja" aria-hidden="true">機械 旋盤 測る 安全 検査 溶接 削る 交換 確認 修理</span><span class="kj" lang="ja" aria-hidden="true">辞書</span><b>Tra từ</b><span>Từ vựng và ngữ pháp</span><small>Tìm bằng tiếng Nhật, romaji hoặc tiếng Việt</small></button><div class="pills" data-nx="dict"></div></div>
  </div>
  <button id="lich0" class="lich"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10.500a6 6 0 0 1 12 0V15l2 3H4l2-3zM10 21h4"/></svg><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
@@ -38,14 +42,15 @@
 
 <section id="stats" class="view" hidden><div class="in pad"><h1>Thống kê học tập</h1><div class="seg" id="sk" role="group" aria-label="Cách xem"><button data-k="all">Tổng quan</button><button data-k="lv">Theo cấp độ</button><button data-k="gr">Theo chủ đề</button></div>
  <div data-s="all"><div class="box ov"><div class="score big" id="sring"></div><dl id="snum"></dl></div><div class="box"><h2>7 ngày qua</h2><div id="chart"></div></div></div>
- <div data-s="lv" class="two eq"><div class="box"><h2>Luyện dịch</h2><div class="levels" id="pt"></div></div><div class="box"><h2>Hội thoại</h2><div class="levels" id="ph"></div></div><div class="box"><h2>Luyện đọc</h2><div class="levels" id="pd"></div></div></div>
+ <div data-s="lv" class="two eq" id="plv"></div>
  <div data-s="gr" class="box"><h2>Hội thoại theo chủ đề</h2><div class="levels" id="pg"></div></div></div></section>
 
 <section id="list" class="view" hidden>
- <div class="in pad"><div class="seg" id="mode" role="group" aria-label="Phần học"><button data-go="t">Luyện dịch</button><button data-go="h">Hội thoại</button><button data-go="d">Luyện đọc</button></div><h1 id="lt"></h1><div class="seg" id="lv" role="group" aria-label="Trình độ"></div>
+ <div class="in pad"><div class="seg" id="mode" role="group" aria-label="Phần học"><button data-go="t">Luyện dịch</button><button data-go="h">Hội thoại</button><button data-go="d">Luyện đọc</button><button data-go="l">Đọc dài</button><button data-go="k">Kanji</button></div><h1 id="lt"></h1><div class="seg" id="lv" role="group" aria-label="Trình độ"></div>
  <div class="tools"><input id="find" type="search" aria-label="Tìm bài" placeholder="Tìm tên bài, từ tiếng Nhật, nghĩa tiếng Việt" autocomplete="off" spellcheck="false">
  <select id="fil" aria-label="Lọc theo tiến độ"><option value="">Tất cả</option><option value="new">Chưa làm</option><option value="done">Đã làm</option><option value="fav">Yêu thích</option></select>
  <select id="grp" aria-label="Lọc theo chủ đề"></select></div>
+ <div class="row" id="kbar" hidden></div>
  <p class="soft" id="lstat" role="status"></p><ol class="rows" id="rows"></ol>
  <button id="more" hidden>Xem thêm</button>
  <div id="ownbox" hidden><h2>Thêm bài của bạn</h2><p>Dán một đoạn tiếng Việt, ví dụ đoạn trong TikTok. Gia sư AI sẽ soạn từ vựng và bài mẫu. Phần này cần bật gia sư AI trong Cài đặt.</p><label for="own">Đoạn tiếng Việt</label><textarea id="own" rows="4" maxlength="1500"></textarea><div class="row"><button id="add" class="main">Tạo bài</button></div><p class="msg" id="msg2" role="status"></p></div></div>
@@ -62,6 +67,7 @@
   <div id="res" hidden></div></div>
   <aside><div class="hd"><h2>Từ vựng mới</h2><span class="cnt" id="nw"></span><button id="tog" class="sm"></button></div><div id="hint"><ul class="words" id="words"></ul><div id="gram"></div></div><div id="mo" hidden><h2>Bài mẫu</h2><p class="soft">Đây là một cách dịch. Cách khác vẫn có thể đúng.</p><div id="mol"></div></div></aside>
  </div></div>
+ <div id="kj" hidden></div>
  <div id="hd" hidden>
   <div class="tabs"><div class="in" id="tabs" role="tablist" aria-label="Các phần của bài"></div></div>
   <div class="in pad">
@@ -73,6 +79,11 @@
   <div data-p="c" role="tabpanel"><p id="role"></p><div id="chat"></div><label for="say">Câu trả lời của bạn bằng tiếng Nhật</label><textarea id="say" lang="ja" rows="2" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off"></textarea><div class="row"><button id="send" class="main">Gửi</button><button id="again">Nói lại từ đầu</button></div><p class="msg" id="msg4" role="status"></p></div>
   <div class="row foot"><button id="hdone"></button><button id="hnext">Phần tiếp theo</button></div><p class="msg" id="msg3" role="status"></p></div>
  </div>
+</section>
+
+<section id="quiz" class="view" hidden>
+ <div class="top"><div class="in"><button id="qback" class="ic" aria-label="Thoát quiz"><svg viewBox="0 0 24 24"><path d="M14 5 7 12l7 7"/></svg></button><span id="qname"></span><span id="qn" class="cnt"></span></div><div class="bar"><i id="qbar"></i></div></div>
+ <div class="in pad narrow"><div id="qz"></div><p class="msg" id="qmsg" role="status"></p></div>
 </section>
 
 <section id="set" class="view" hidden><div class="in pad narrow"><h1>Cài đặt</h1>
@@ -87,6 +98,7 @@
  <label for="ak">Khóa Gemini</label><input id="ak" type="password" autocomplete="off" spellcheck="false"><div class="row"><button id="ab" class="main">Lưu và kiểm tra</button><button id="ad">Xóa khóa</button></div><p class="msg" id="am" role="status"></p></div>
  <div class="box"><h2>Hiển thị</h2><div class="opts"><div><span>Nền</span><div class="seg" id="th" role="group" aria-label="Nền"><button data-h="">Theo máy</button><button data-h="light">Sáng</button><button data-h="dark">Tối</button></div></div><div><span>Cỡ chữ</span><div class="seg" id="fs" role="group" aria-label="Cỡ chữ"><button data-f="0">Vừa</button><button data-f="1">Lớn</button><button data-f="2">Rất lớn</button></div></div><div><label for="topic">Chủ đề yêu thích</label><select id="topic"></select></div><div><span>Học không cần mạng</span><b class="good">Luôn bật</b></div></div></div>
  <div class="box"><h2>Giọng đọc tiếng Nhật</h2><p id="vs"></p><div class="row"><button id="vt">Nghe thử</button><button data-link="voice">Mở cài đặt giọng nói của máy</button></div></div><p class="soft" id="ver"></p></div>
+ <div class="box"><h2>Nguồn dữ liệu chữ Hán</h2><p class="soft">Cách đọc và số nét lấy từ KANJIDIC2, JMdict của EDRDG (giấy phép CC BY-SA 4.0). Hình nét viết lấy từ KanjiVG của Ulrich Apel (giấy phép CC BY-SA 3.0). JLPT không công bố danh sách chữ Hán, nên cách chia N5 đến N1 ở đây theo cách chia thông dụng.</p></div>
 </section>
 </main>
-<script src="wanakana.min.js"></script><script src="cham.js"></script><script src="cham-viet.js"></script><script src="google.js"></script><script src="core.js"></script><script src="cau-noi.js"></script><script src="tranh.js"></script><script src="app.js"></script></body></html>
+<script src="wanakana.min.js"></script><script src="cham.js"></script><script src="cham-viet.js"></script><script src="google.js"></script><script src="core.js"></script><script src="cau-noi.js"></script><script src="tranh.js"></script><script src="kanji.js"></script><script src="app.js"></script></body></html>

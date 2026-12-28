@@ -143,3 +143,23 @@ button,select,.btn{border-radius:23px}button.sm{border-radius:20px}.ic{border-ra
  .decks{grid-template-columns:minmax(0,1fr);gap:14px;margin:14px 0}.sum{padding:14px 16px;gap:10px 14px;border-radius:26px}.sum small{font-size:.86rem}.sum b{font-size:1.12rem}.days14{grid-template-columns:repeat(7,minmax(0,1fr));padding:10px;border-radius:20px}.days14 i:nth-child(-n+7){display:none}.days14 svg{max-width:34px}
  .pgs details{padding-inline:14px}.pgs summary{gap:12px}.lvs button{font-size:.8rem}.bot{bottom:calc(var(--nav) + env(safe-area-inset-bottom))}
 }
+
+/* ---- 1.7: Kanji, quiz, Đọc dài ---- */
+.kk{--k:#0f7480;--k2:#1c98a6}.kl{--k:#7a3bd1;--k2:#9a62ea}
+#mode{overflow-x:auto;scrollbar-width:none}#mode button{flex:none}#kbar{margin:0 0 14px}
+.dk>.rain{word-spacing:1.4em}
+.kchips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.kchips button{width:52px;min-height:52px;padding:0;border-radius:16px;background:var(--card);font:700 1.45rem/1 "M PLUS 1",sans-serif}.kchips [aria-pressed=true]{background:linear-gradient(var(--pri2),var(--pri));color:var(--on)}
+.kc{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:clamp(20px,3.5vw,40px);align-items:start}.kv .row{justify-content:center}.kv [aria-pressed=true]{color:var(--pri)}
+.net{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:28px;background:var(--card);stroke-width:4}.net .o{stroke:var(--rule);stroke-width:.8;stroke-dasharray:3 3}.net .m{stroke:color-mix(in srgb,var(--ink) 13%,transparent)}.net .v{stroke:var(--ink);stroke-dasharray:1;stroke-dashoffset:1;animation:net .42s linear forwards;animation-delay:calc(var(--i)*.46s + .25s)}.net text{fill:var(--act);stroke:none;font:700 7px "Be Vietnam Pro",sans-serif;text-anchor:middle}
+@keyframes net{to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.net .v{animation:none;stroke-dashoffset:0}}
+.khv{margin:0;font-size:1.9rem;font-weight:800;letter-spacing:-.01em;line-height:1.2;color:var(--pri)}.kn{margin:2px 0 0;font-size:1.15rem;font-weight:600}.ki h2{margin-top:22px}
+.ki dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0;padding:14px 18px;border-radius:20px;background:var(--card)}.ki dt{color:var(--soft)}.ki dd{margin:0;font-weight:700;font-size:1.08rem}
+.kw2{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr));gap:10px}.kw2 button,.kex{display:block;width:100%;padding:12px 18px;border-radius:20px;background:var(--card);text-align:left;font-weight:400}.kw2 span,.kex span{display:block}.kex .jp{font-weight:600;line-height:1.9}
+.kq{margin-top:14px;text-align:center;color:var(--soft)}#kj .bot button:first-child:disabled{opacity:.5}
+#qname{flex:1;font-weight:600;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#qn{margin:0}#quiz .bar{height:6px;border-radius:0}#quiz .bar i{background:var(--act);transition:width .3s}#quiz .narrow{margin-inline:auto}
+.qh{font-weight:600;color:var(--soft);text-align:center;margin-top:8px}.qbig{margin:6px 0;text-align:center;font-weight:700;font-size:clamp(3rem,13vw,5rem);line-height:1.25;overflow-wrap:anywhere}.qsub{min-height:1.6em;text-align:center;font-size:1.12rem}
+.qo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}.qo button{display:flex;align-items:center;gap:12px;min-height:68px;padding:10px 16px;border-radius:22px;background:var(--card);text-align:left;font-weight:600;font-size:1.05rem}.qo [lang=ja]{font:700 1.3rem/1.3 "M PLUS 1",sans-serif}.qo.c [lang=ja]{font-size:2.1rem}.qo i{flex:none;display:grid;place-content:center;width:30px;height:30px;border-radius:50%;background:var(--bg);color:var(--soft);font:600 .9rem/1 "Be Vietnam Pro",sans-serif}
+.qo button:disabled{opacity:.55}.qo .y:disabled{opacity:1;background:var(--okbg);color:var(--ok)}.qo .x:disabled{opacity:1;background:var(--badbg);color:var(--bad)}
+.kr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:12px 18px;margin:0 0 10px;border-radius:22px;background:var(--card)}.fb .kr{margin:8px 0 0;background:var(--bg)}.kr>b{font:700 2.4rem/1.1 "M PLUS 1",sans-serif}.kr p{margin:0}.kr p[lang]{line-height:1.9}
+#mode{position:relative}@media(min-width:1180px){.decks{grid-template-columns:repeat(3,minmax(0,1fr))}.pills:has(.pill+.pill) .pill>svg,.pills:has(.pill+.pill) small{display:none}}
+@media(max-width:820px){#mode{width:100%}.kc{grid-template-columns:minmax(0,1fr)}.net{max-width:250px;margin:auto}.kchips{gap:6px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.kchips button{width:auto}.qo{gap:8px}.qo button{padding:8px 12px;gap:9px}.qo:not(.c):not(:has([lang=ja])){grid-template-columns:minmax(0,1fr)}.qo button{min-height:58px}}
