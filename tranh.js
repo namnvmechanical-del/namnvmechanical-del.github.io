@@ -1,4 +1,4 @@
-// Tranh minh họa vẽ bằng SVG: phong cảnh trang chủ và cảnh cho từng nhóm chủ đề hội thoại
+// Tranh minh họa vẽ bằng SVG: cảnh cho từng nhóm chủ đề hội thoại
 (() => {
   const many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
   const fuji = (x, y, k, a, b, snow) => `<g transform="translate(${x} ${y}) scale(${k})"><path fill="${a}" d="M-290 0c110-40 190-110 246-196 12-18 22-24 44-24s34 6 46 24c56 86 146 156 264 196z"/><path fill="${b}" d="M0-220c22 0 34 6 46 24 56 86 146 156 264 196H70C50-60 36-150 0-220z"/><path fill="${snow}" d="M-44-196c12-18 22-24 44-24s34 6 46 24c10 16 21 31 33 46l-25-8-20 26-26-24-24 30-20-28-32 14c9-18 17-37 24-56z"/></g>`;
@@ -10,7 +10,6 @@
   const cloud = (x, y, k) => `<path transform="translate(${x} ${y}) scale(${k})" fill="#fff" opacity=".92" d="M0 38h170a20 20 0 0 0-8-38 34 34 0 0 0-62-12 26 26 0 0 0-44 14 20 20 0 0 0-56 36z"/>`;
   const box = (vb, inner, cls = '') => `<svg class="${cls}" viewBox="${vb}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${inner}</svg>`;
 
-  const home = n => box('0 0 1200 460', `<defs><linearGradient id="nen${+n}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${n ? '#0c1538' : '#1766dd'}"/><stop offset=".6" stop-color="${n ? '#2b3a80' : '#5aa9f2'}"/><stop offset=".95" stop-color="${n ? '#86609f' : '#ffd9df'}"/></linearGradient></defs><path fill="url(#nen${+n})" d="M0 0h1200v460H0z"/>${n ? many(36, i => `<circle cx="${(i * 197) % 1200}" cy="${(i * 61) % 210 + 8}" r="${1.4 + i % 3 * .6}" fill="#fff" opacity=".8"/>`) + '<circle cx="1010" cy="90" r="40" fill="#ffe9b0"/>' : cloud(1010, 120, .8) + cloud(690, 70, .55)}${n ? fuji(600, 410, 1.12, '#33457f', '#273665', '#dbe4ff') : fuji(600, 410, 1.12, '#4a78c9', '#3560ad', '#fff')}<path fill="${n ? '#1b2a5c' : '#5f9a78'}" d="M0 400c200-36 380-10 600 4s420-30 600-10v80H0z"/>${pagoda(842, 446, .98)}${sakura(n ? ['#a56a92', '#8a4f7c', '#c48aad'] : undefined)}`, 'canh');
 
   // Máy CNC trong xưởng
   const cnc = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})"><path fill="#24304a" d="M-150-14h300v14h-300z"/><path fill="#eef2f8" d="M-160-150q0-12 12-12h296q12 0 12 12v136h-320z"/><path fill="#c9d3e3" d="M96-162h52q12 0 12 12v136H96z"/><path fill="#2b3a5c" d="M-130-138h150v92h-150z"/><path fill="#6fb3ea" d="M-122-130h134v76h-134z"/><path fill="#a8d5f7" d="M-122-130h60l-40 76h-20z"/><path fill="#8794ad" d="M-72-130h34v26h-10l-7 18-7-18h-10z"/><path fill="#5b6a86" d="M-100-66h90v12h-90z"/><path fill="#1c2742" d="M108-132h40v52h-40z"/><path fill="#5fe0a5" d="M113-126h30v20h-30z"/><circle cx="118" cy="-94" r="4" fill="#ff5a3c"/><circle cx="131" cy="-94" r="4" fill="#ffc93c"/><path fill="#1a6fe8" d="M-160-34h320v8h-320z"/><path fill="#9aa6bd" d="M60-206h8v44h-8z"/><path fill="#ff5a3c" d="M57-222h14v10H57z"/><path fill="#46cf8b" d="M57-212h14v8H57z"/></g>`;
@@ -22,5 +21,5 @@
     nui: `<path fill="#8cc6f7" d="M0 0h800v360H0z"/><path fill="#d9eefc" d="M0 200h800v160H0z"/>${cloud(70, 80, .7)}${cloud(610, 60, .6)}${fuji(400, 300, 1.05, '#4a78c9', '#3560ad', '#fff')}<path fill="#5f9a78" d="M0 290c200-26 380-6 480 4s200-20 320-6v80H0z"/>${pagoda(640, 330, .62)}${bloom(60, 330, 60)}${bloom(190, 346, 40)}${bloom(520, 350, 34)}${bloom(770, 330, 50)}`,
   };
   const SCENE = { 2: 'xuong', 3: 'pho', 8: 'pho', 4: 'quan' };
-  window.TRANH = { home, scene: gr => box('0 0 800 360', S[SCENE[gr] || 'nui']) };
+  window.TRANH = { scene: gr => box('0 0 800 360', S[SCENE[gr] || 'nui']) };
 })();
