@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Tải Luyện tiếng Nhật cho Windows</title>
+<style>body{font:17px/1.6 "Segoe UI",system-ui,sans-serif;max-width:34rem;margin:12vh auto;padding:0 1.25rem;color:#1b1b22;background:#fff}h1{font-size:1.6rem;line-height:1.3}button,a.n{display:inline-block;font:600 1.05rem "Segoe UI",system-ui,sans-serif;color:#fff;background:#6d3fe0;border:0;border-radius:12px;padding:.85rem 1.4rem;cursor:pointer;text-decoration:none}button:disabled{background:#8d8a99;cursor:default}progress{width:100%;height:.8rem;accent-color:#6d3fe0;margin-top:1rem}@media(prefers-color-scheme:dark){body{color:#eee;background:#0e0f14}}</style></head><body>
+<h1>Luyện tiếng Nhật 1.8.0 cho Windows</h1><p>File cài 115 MB, có 7640 bài học và 2136 chữ Hán. Cài đè lên bản cũ được, kết quả học vẫn giữ.</p>
+<button id="b">Tải file cài</button><progress id="p" max="120741259" value="0" hidden></progress><p id="s" role="status"></p>
+<p>Tải xong thì mở file để cài. Nếu Windows hiện cảnh báo xanh, bấm "Thông tin thêm" rồi "Vẫn chạy".</p>
+<script>
+const V='1.8.0',N=120741259,H='be554f3298b7ff709da03013850444985194234db05a94b2c14d3b4eca12a436',b=document.getElementById('b'),p=document.getElementById('p'),s=document.getElementById('s');
+b.onclick=async()=>{b.disabled=true;p.hidden=false;p.value=0;let n=0;const parts=[];
+try{for(let i=0;i*4e7<N;i++){const r=await fetch('win/'+V+'-'+i);if(!r.ok)throw 0;const d=r.body.getReader();for(;;){const{done,value}=await d.read();if(done)break;parts.push(value);n+=value.length;p.value=n;s.textContent='Đang tải '+Math.floor(n/N*100)+'%. Đừng đóng trang này.'}}
+const f=new Blob(parts,{type:'application/octet-stream'});s.textContent='Đang kiểm tra file.';
+const h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',await f.arrayBuffer()))].map(x=>x.toString(16).padStart(2,'0')).join('');if(h!==H)throw 0;
+const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download='LuyenTiengNhat-Setup-'+V+'.exe';document.body.append(a);a.click();a.remove();s.textContent='Xong. File LuyenTiengNhat-Setup-'+V+'.exe nằm trong thư mục Tải xuống.'}
+catch{s.textContent='Tải bị ngắt giữa chừng. Kiểm tra mạng rồi bấm tải lại.'}b.disabled=false}
+</script></body></html>
